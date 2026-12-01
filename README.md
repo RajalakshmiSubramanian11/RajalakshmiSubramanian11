@@ -18,17 +18,19 @@
 <img width="100" height="100" alt="powerbi" src="https://github.com/user-attachments/assets/cb073901-1d0e-40d0-a35c-2de4e5718f0d" />
 </a>
 
-<a href="https://github.com/RajalakshmiSubramanian11/AtliQ-Media-to-Decode-the-2026-Tamil-Nadu-Election">
+<a href="https://github.com/RajalakshmiSubramanian11/SQL-Project">
 <img width="100" height="100" alt="mysql" src="https://github.com/user-attachments/assets/8257dad9-0e57-4f2e-8893-4a6dd8c8e3d9" />
+</a>
+
+<a href="https://github.com/RajalakshmiSubramanian11/SQL-Project">
+<img width="100" height="100" alt="excel" src="https://github.com/user-attachments/assets/9cdf63ed-e4a2-4cef-9437-6c49b1dc7534" />
 </a>
 
 
 </p>
 
 
-<img width="100" height="100" alt="mysql" src="https://github.com/user-attachments/assets/8257dad9-0e57-4f2e-8893-4a6dd8c8e3d9" />
 
-<img width="100" height="100" alt="excel" src="https://github.com/user-attachments/assets/9cdf63ed-e4a2-4cef-9437-6c49b1dc7534" />
 
 
   ![MySQL](https://img.shields.io/badge/-MySQL-333333?style=flat&logo=mysql)
