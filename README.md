@@ -9,9 +9,17 @@
 ---
 <h2> 🛠 &nbsp;Languages and Tools :</h2>
 
-
+<p align="left">
+<a href="https://github.com/RajalakshmiSubramanian11/Amazon-Web-Scraping-Using-Python">
 <img width="100" height="100" alt="python" src="https://github.com/user-attachments/assets/30688872-cb80-4cb9-867b-a5e70a476991" />
+</a>
 
+<a href="https://github.com/RajalakshmiSubramanian11/Amazon-Web-Scraping-Using-Python">
+<img width="100" height="100" alt="powerbi" src="https://github.com/user-attachments/assets/cb073901-1d0e-40d0-a35c-2de4e5718f0d" />
+</a>
+
+
+</p>
 
 <img width="100" height="100" alt="powerbi" src="https://github.com/user-attachments/assets/cb073901-1d0e-40d0-a35c-2de4e5718f0d" />
 
