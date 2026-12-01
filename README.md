@@ -5,9 +5,7 @@
 - ⚡ &nbsp; Embarking on coding and growing my GitHub project portfolio to launch my career in data, while expanding my technical and analytical abilities.
 - 💻 &nbsp; Mathematics graduate, Focusing on enhancing my SQL proficiency to extract valuable insights from data, and developing my understanding of Power BI.
 
-
 ---
-
 
 <h2> Technical Toolkit </h2>
 
@@ -17,6 +15,8 @@
 - Experienced in developing interactive dashboards and visualisations using **Power BI** to present meaningful insights.
 - Skilled in data cleaning, data transformation and exploratory data analysis to improve data quality and identify patterns.
 - Able to validate analytical findings and communicate insights through dashboards, reports and stakeholder presentations.
+
+---
 
 <h2> &nbsp;Languages and Tools :</h2>
 
@@ -41,6 +41,8 @@
 </p>
   
   ---
+
+  
 
 <h3> &nbsp;Connect with Me </h3>
 
