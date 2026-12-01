@@ -9,7 +9,7 @@
 ---
 <h2> 🛠 &nbsp;Languages and Tools :</h2>
 
-<p align="left">
+<p align="center">
 <a href="https://github.com/RajalakshmiSubramanian11/Amazon-Web-Scraping-Using-Python">
 <img width="100" height="100" alt="python" src="https://github.com/user-attachments/assets/30688872-cb80-4cb9-867b-a5e70a476991" />
 </a>
@@ -22,23 +22,11 @@
 <img width="100" height="100" alt="mysql" src="https://github.com/user-attachments/assets/8257dad9-0e57-4f2e-8893-4a6dd8c8e3d9" />
 </a>
 
-<a href="https://github.com/RajalakshmiSubramanian11/SQL-Project">
+<a href="https://github.com/RajalakshmiSubramanian11/Excel-Projects">
 <img width="100" height="100" alt="excel" src="https://github.com/user-attachments/assets/9cdf63ed-e4a2-4cef-9437-6c49b1dc7534" />
 </a>
 
-
 </p>
-
-
-
-
-
-  ![MySQL](https://img.shields.io/badge/-MySQL-333333?style=flat&logo=mysql)
-  ![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python)
-  ![Excel](https://img.shields.io/badge/-Excel-333333?style=flat&logo=excel)
-  ![Tableau](https://img.shields.io/badge/-Tableau-333333?style=flat&logo=tableau)
-  ![Power BI](https://img.shields.io/badge/-PowerBI-333333?style=flat&logo=powerbi)
-
   
   ---
 
