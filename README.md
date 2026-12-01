@@ -18,6 +18,18 @@
 
 ---
 
+<h2> Repositories </h2>
+
+<p align="left">
+
+<a href="https://github.com/RajalakshmiSubramanian11?tab=repositories">
+<img width="100" height="100" alt="folder" src="https://github.com/user-attachments/assets/dce54ead-5121-44e3-8db0-cb57002e0b9e" />
+</a>
+
+</p>
+  
+---
+
 <h2> &nbsp;Languages and Tools :</h2>
 
 <p align="center">
@@ -42,14 +54,12 @@
   
   ---
 
-  
-
 <h3> &nbsp;Connect with Me </h3>
 
-<p align="center">
+<p align="left">
 <a href="https://www.linkedin.com/in/rajalakshmi-subramanian-910812370/">
-  <img width="25" height="25" alt="linkedin (1)" src="https://github.com/user-attachments/assets/f5a955fd-9783-4a71-bc47-9ca031fe5132" />
-
+<img width="100" height="100" alt="linkedin (1)" src="https://github.com/user-attachments/assets/f5a955fd-9783-4a71-bc47-9ca031fe5132" />
 </a>
-<a href="mailto:rajalakshmi.ramesh@yahoo.com"><img width="25" height="25" alt="gmail" src="https://github.com/user-attachments/assets/e2768185-f26a-487b-a3bc-1741d31f76c4" /></a>
+
+<a href="mailto:rajalakshmi.ramesh@yahoo.com"><img width="100" height="100" alt="gmail" src="https://github.com/user-attachments/assets/e2768185-f26a-487b-a3bc-1741d31f76c4" /></a>
 </p>
